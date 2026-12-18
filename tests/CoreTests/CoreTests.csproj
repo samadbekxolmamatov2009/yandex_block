@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Windows'ga bog'liq bo'lmagan mantiqni (parol, +5 daqiqa, so'rovlar, siyosat ro'yxati) tekshiradi -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <NoWarn>SYSLIB0041;SYSLIB0060</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/YandexBlock/Config.cs" />
+    <Compile Include="../../src/YandexBlock/State.cs" />
+    <Compile Include="../../src/YandexBlock/Commands.cs" />
+    <Compile Include="../../src/YandexBlock/Ipc.cs" />
+    <Compile Include="../../src/YandexBlock/PolicyList.cs" />
+  </ItemGroup>
+</Project>
