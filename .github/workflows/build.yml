@@ -1,0 +1,19 @@
+name: EXE yig'ish
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testlar
+        run: dotnet run --project tests/CoreTests -c Release
+      - name: Yig'ish
+        run: dotnet build src/YandexBlock -c Release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: YandexBlock-exe
+          path: src/YandexBlock/bin/Release/net48/YandexBlock.exe
